@@ -336,13 +336,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Data manipulation with [Pandas](https://pandas.pydata.org)
 - PDF generation with [ReportLab](https://www.reportlab.com)
 
-## 📞 Support
-
-- 📧 Email: support@economicsdsl.org
-- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/EconomicsDSL/discussions)
-- 🐛 Issues: [GitHub Issues](https://github.com/yourusername/EconomicsDSL/issues)
-- 📖 Documentation: [docs.economicsdsl.org](https://docs.economicsdsl.org)
-
 ---
 
 <div align="center">
