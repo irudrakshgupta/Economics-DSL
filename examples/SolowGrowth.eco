@@ -1,0 +1,24 @@
+model SolowGrowth {
+    A = 1.0
+    alpha = 0.33
+    savings_rate = 0.2
+    depreciation = 0.05
+    labor = 1.0
+    capital = 1.0
+
+    output = A * capital^alpha * labor^(1 - alpha)
+    capital = capital + (savings_rate * output - depreciation * capital)
+
+    simulate over 50 years
+    plot output vs time
+    generate_report(format="pdf")
+}
+
+
+
+
+
+
+
+
+

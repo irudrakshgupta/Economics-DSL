@@ -1,0 +1,1 @@
+🏛️ Advanced DSL for economic modeling with AI-powered agents, automatic equilibrium solving, causal analysis, and unified DSGE/ABM simulation. Features ML integration, policy experiments, and macro-micro bridge engine.
